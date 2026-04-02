@@ -25,8 +25,8 @@ if uploaded_file :
 
     payload = selected_row.drop(["attack_cat", "label"],
     errors="ignore").to_dict()
-
-    response = requests.post(url="http://127.0.0.1:8000/explanation",
+    #http://127.0.0.1:8000/explanation url build
+    response = requests.post(url="http://backend:8000/explanation",
             json=payload)
     result = response.json()
 
