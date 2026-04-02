@@ -1,0 +1,10 @@
+dataset :
+  path : "dataset/UNSW_NB15_training.csv"
+
+model : 
+  scaler : "models/scaler.pkl"
+  random_forest : "models/random_best.pkl"
+
+ai:
+  temperature : 0.8
+  name : "llama-3.1-8b-instant"
